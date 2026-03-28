@@ -10,13 +10,12 @@
 Open a terminal and navigate to the project directory:
 
 ```bash
-cd /Users/sundarakota/IdeaProjects/RecordProcessing
+cd <your-clone-path>
 ```
 
 Run the application using Maven:
 
 ```bash
-cd /Users/sundarakota/IdeaProjects/RecordProcessing
 ./mvnw spring-boot:run
 ```
 

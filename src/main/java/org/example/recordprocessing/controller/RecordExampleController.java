@@ -18,7 +18,8 @@ public class RecordExampleController {
     
     /**
      * Returns a person record as JSON.
-     * The record's toString() is automatically used for serialization.
+     * Jackson serializes the record by its components (name, age, email);
+     * toString() is not used for JSON serialization.
      */
     @GetMapping("/person")
     public Person getPerson() {
