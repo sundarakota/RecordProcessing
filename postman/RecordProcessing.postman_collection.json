@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "RecordProcessing API",
+    "description": "Ready-to-import collection for Java record demo endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "8b42b55f-48c1-4e67-a037-e4f665bdca6d"
+  },
+  "item": [
+    {
+      "name": "Get Person",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/person",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "person"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get All People",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/people",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "people"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Processed Record",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/processed-record",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "processed-record"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Person Info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/person-info",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "person-info"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
+
